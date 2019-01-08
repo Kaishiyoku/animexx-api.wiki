@@ -1,12 +1,1 @@
-Development status of available API-endpoints:
-
-- [ ] GET /api/event-descriptions
-- [ ] GET /api/event-descriptions/{id}
-- [x] GET /api/event-series
-- [x] GET /api/event-series/{id}
-- [x] GET /api/event-types
-- [ ] GET /api/event-types/{id}
-- [ ] GET /api/events
-- [ ] GET /api/events/{id}
-- [x] GET /api/users
-- [x] GET /api/users/{id}
+- [[API development status|API-development-status]]
