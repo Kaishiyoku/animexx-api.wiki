@@ -5,7 +5,7 @@ Development status of available API-endpoints:
 - [x] GET /api/event-series
 - [x] GET /api/event-series/{id}
 - [x] GET /api/event-types
-- [ ] GET /api/event-types/{id}
+- [x] GET /api/event-types/{id}
 - [ ] GET /api/events
 - [ ] GET /api/events/{id}
 - [x] GET /api/users
