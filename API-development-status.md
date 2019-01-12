@@ -1,6 +1,6 @@
 Development status of available API-endpoints:
 
-- [ ] GET /api/event-descriptions
+- [x] GET /api/event-descriptions
 - [ ] GET /api/event-descriptions/{id}
 - [x] GET /api/event-series
 - [x] GET /api/event-series/{id}
